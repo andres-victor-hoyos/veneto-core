@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "mudblazor": {
+      "source": "stuartf303/vandaemon",
+      "sourceType": "github",
+      "computedHash": "cf3179370130e19fb0781f1a916ad82768a7b7726d5d604e3cbd4b9cb9aac4d2"
+    }
+  }
+}

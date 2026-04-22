@@ -1,0 +1,1762 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5E90AEFD-1B49-4D19-8F1D-0270D96754D3}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VenetoDigital.UI</RootNamespace>
+    <AssemblyName>Veneto Pronto</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ManifestCertificateThumbprint>CF15D0CB5945973B13E50F34218F1B0ED0407C0D</ManifestCertificateThumbprint>
+    <ManifestKeyFile>VenetoDigital.UI_1_TemporaryKey.pfx</ManifestKeyFile>
+    <GenerateManifests>true</GenerateManifests>
+    <SignManifests>false</SignManifests>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <TargetZone>Internet</TargetZone>
+    <ApplicationIcon>logoIco48x48.ico</ApplicationIcon>
+    <StartupObject>VenetoDigital.UI.Program</StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <TargetFrameworkProfile />
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <ForceDesignerDPIUnaware>true</ForceDesignerDPIUnaware>
+    <PublishUrl>C:\VD\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <InstallUrl>http://SVP3/</InstallUrl>
+    <ProductName>Veneto Pronto</ProductName>
+    <PublisherName>Veneto</PublisherName>
+    <SuiteName>Veneto Pronto</SuiteName>
+    <CreateWebPageOnPublish>true</CreateWebPageOnPublish>
+    <WebPage>publish.htm</WebPage>
+    <OpenBrowserOnPublish>false</OpenBrowserOnPublish>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>1.5.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == '9DEJULIO|AnyCPU'">
+    <OutputPath>bin\9DEJULIO\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == '7 DE MARZO|AnyCPU'">
+    <OutputPath>bin\7 DE MARZO\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Andres|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Andres\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'IRIONDO|AnyCPU'">
+    <OutputPath>bin\IRIONDO\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus, Version=4.5.3.3, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.4.5.3.3\lib\net40\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelDataReader, Version=3.6.0.0, Culture=neutral, PublicKeyToken=93517dbe6a4012fa, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelDataReader.3.6.0\lib\net45\ExcelDataReader.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelDataReader.DataSet, Version=3.6.0.0, Culture=neutral, PublicKeyToken=93517dbe6a4012fa, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelDataReader.DataSet.3.6.0\lib\net35\ExcelDataReader.DataSet.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Maps.MapControl.WPF">
+      <HintPath>..\Common\BINGMAPS\Microsoft.Maps.MapControl.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json.Bson, Version=1.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.Bson.1.0.2\lib\net45\Newtonsoft.Json.Bson.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="PresentationFramework">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Net.Http.Formatting, Version=6.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Client.6.0.0\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Text.Encoding.CodePages, Version=9.0.0.2, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encoding.CodePages.9.0.2\lib\net462\System.Text.Encoding.CodePages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsBase">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsFormsIntegration">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ABMs Grales\ABMSistemasReceptores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMSistemasReceptores.Designer.cs">
+      <DependentUpon>ABMSistemasReceptores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMBonos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMBonos.Designer.cs">
+      <DependentUpon>ABMBonos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMBarrios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMBarrios.Designer.cs">
+      <DependentUpon>ABMBarrios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMBase.designer.cs">
+      <DependentUpon>ABMBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMCalles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMCalles.Designer.cs">
+      <DependentUpon>ABMCalles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMEntidadesFinancieras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMEntidadesFinancieras.Designer.cs">
+      <DependentUpon>ABMEntidadesFinancieras.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMFamilias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMFamilias.Designer.cs">
+      <DependentUpon>ABMFamilias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMMediosdePago.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMMediosdePago.Designer.cs">
+      <DependentUpon>ABMMediosdePago.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmMsgForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmMsgForm.Designer.cs">
+      <DependentUpon>frmMsgForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deposito\frmActualizacionStockNoEncontradosYDuplicados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deposito\frmActualizacionStockNoEncontradosYDuplicados.Designer.cs">
+      <DependentUpon>frmActualizacionStockNoEncontradosYDuplicados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deposito\frmActualizacionStockTotales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deposito\frmActualizacionStockTotales.Designer.cs">
+      <DependentUpon>frmActualizacionStockTotales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deposito\frmActualizarStockExcel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deposito\frmActualizarStockExcel.Designer.cs">
+      <DependentUpon>frmActualizarStockExcel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fiscal\Services\IInvoiceService.cs" />
+    <Compile Include="SimpleCache.cs" />
+    <Compile Include="CajaChicaYGastos\frmCaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmCaja.Designer.cs">
+      <DependentUpon>frmCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmCierreCaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmCierreCaja.Designer.cs">
+      <DependentUpon>frmCierreCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmConsultarMovimientos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmConsultarMovimientos.Designer.cs">
+      <DependentUpon>frmConsultarMovimientos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmCambiarMontoInicial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmCambiarMontoInicial.Designer.cs">
+      <DependentUpon>frmCambiarMontoInicial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmMovimientosXCaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmMovimientosXCaja.Designer.cs">
+      <DependentUpon>frmMovimientosXCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmNuevoEgreso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmNuevoEgreso.Designer.cs">
+      <DependentUpon>frmNuevoEgreso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmNuevoIngreso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmNuevoIngreso.Designer.cs">
+      <DependentUpon>frmNuevoIngreso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesVD\ControlesWPF\BingMap.xaml.cs">
+      <DependentUpon>BingMap.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Deposito\frmAperturaBaldes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deposito\frmAperturaBaldes.Designer.cs">
+      <DependentUpon>frmAperturaBaldes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deposito\frmMovimientosRTF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deposito\frmMovimientosRTF.Designer.cs">
+      <DependentUpon>frmMovimientosRTF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fiscal\FiscalInfo.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>FiscalInfo.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Fiscal\Context.cs" />
+    <Compile Include="Fiscal\Electronica.cs" />
+    <Compile Include="Fiscal\PrintInfo.cs" />
+    <Compile Include="Fiscal\IFiscalStrategy.cs" />
+    <Compile Include="Fiscal\Papel.cs" />
+    <Compile Include="Fiscal\returnEntity.cs" />
+    <Compile Include="Fiscal\Services\InvoiceService.cs" />
+    <Compile Include="frmCambiarConexion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCambiarConexion.Designer.cs">
+      <DependentUpon>frmCambiarConexion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSegundoNivelLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSegundoNivelLogin.Designer.cs">
+      <DependentUpon>frmSegundoNivelLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCambioPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCambioPassword.Designer.cs">
+      <DependentUpon>frmCambioPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmNuevoTexto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmNuevoTexto.Designer.cs">
+      <DependentUpon>frmNuevoTexto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deposito\frmConsultaRetiros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deposito\frmConsultaRetiros.Designer.cs">
+      <DependentUpon>frmConsultaRetiros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deposito\frmRetiroBusqueda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deposito\frmRetiroBusqueda.Designer.cs">
+      <DependentUpon>frmRetiroBusqueda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deposito\frmRetiros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deposito\frmRetiros.Designer.cs">
+      <DependentUpon>frmRetiros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmWaitImport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmWaitImport.Designer.cs">
+      <DependentUpon>frmWaitImport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Iconos.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Iconos.resx</DependentUpon>
+    </Compile>
+    <Compile Include="IconosSmall.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>IconosSmall.resx</DependentUpon>
+    </Compile>
+    <Compile Include="ImpresionComandas\IPrint.cs" />
+    <Compile Include="ImpresionComandas\RawPrinterHelper.cs" />
+    <Compile Include="Informes\frmPagosOnline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Informes\frmPagosOnline.Designer.cs">
+      <DependentUpon>frmPagosOnline.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Informes\frmInformeBonos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Informes\frmInformeBonos.Designer.cs">
+      <DependentUpon>frmInformeBonos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Informes\frmInformeRetiros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Informes\frmInformeRetiros.Designer.cs">
+      <DependentUpon>frmInformeRetiros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Informes\frmPrevisualizacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Informes\frmPrevisualizacion.Designer.cs">
+      <DependentUpon>frmPrevisualizacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Maps\frmBingMap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Maps\frmBingMap.Designer.cs">
+      <DependentUpon>frmBingMap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Maps\frmMapsV8.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Maps\frmMapsV8.Designer.cs">
+      <DependentUpon>frmMapsV8.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Mostrador\frmBono.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mostrador\frmBono.Designer.cs">
+      <DependentUpon>frmBono.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Mostrador\frmDevoluciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mostrador\frmDevoluciones.Designer.cs">
+      <DependentUpon>frmDevoluciones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Mostrador\frmMensajePendientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mostrador\frmMensajePendientes.Designer.cs">
+      <DependentUpon>frmMensajePendientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moviles\frmPlanillasCierre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmPlanillasCierre.Designer.cs">
+      <DependentUpon>frmPlanillasCierre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moviles\frmDetallePedido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmDetallePedido.Designer.cs">
+      <DependentUpon>frmDetallePedido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moviles\frmPlanillas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmPlanillas.Designer.cs">
+      <DependentUpon>frmPlanillas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmBusquedaProductosRanking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmBusquedaProductosRanking.Designer.cs">
+      <DependentUpon>frmBusquedaProductosRanking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmPagoMixto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmPagoMixto.Designer.cs">
+      <DependentUpon>frmPagoMixto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidoPromoSeleccion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidoPromoSeleccion.Designer.cs">
+      <DependentUpon>frmPedidoPromoSeleccion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidoCombo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidoCombo.Designer.cs">
+      <DependentUpon>frmPedidoCombo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidoPromo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidoPromo.Designer.cs">
+      <DependentUpon>frmPedidoPromo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidoRetiros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidoRetiros.Designer.cs">
+      <DependentUpon>frmPedidoRetiros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidosProgramados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidosProgramados.Designer.cs">
+      <DependentUpon>frmPedidosProgramados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Reportes.cs" />
+    <Compile Include="Sistema\ABMPromociones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\ABMPromociones.Designer.cs">
+      <DependentUpon>ABMPromociones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sistema\ABMPromocionesDetalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\ABMPromocionesDetalle.Designer.cs">
+      <DependentUpon>ABMPromocionesDetalle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Clientes\frmBuscarCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Clientes\frmBuscarCliente.Designer.cs">
+      <DependentUpon>frmBuscarCliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesVD\ComboBoxListaPrecios.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ControlesVD\ControlesWPF\PadNumericoSoloNumeros.xaml.cs">
+      <DependentUpon>PadNumericoSoloNumeros.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesVD\ControlesWPF\PadNumerico.xaml.cs">
+      <DependentUpon>PadNumerico.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesVD\TextBoxStandardDecimals.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="frmCambioLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCambioLogin.Designer.cs">
+      <DependentUpon>frmCambioLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moviles\frmAutorizar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmAutorizar.Designer.cs">
+      <DependentUpon>frmAutorizar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmGastos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CajaChicaYGastos\frmGastos.Designer.cs">
+      <DependentUpon>frmGastos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmAgregarCalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmAgregarCalle.Designer.cs">
+      <DependentUpon>frmAgregarCalle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sistema\ABMUsuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\ABMUsuarios.Designer.cs">
+      <DependentUpon>ABMUsuarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sistema\frmColumna.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\frmColumna.Designer.cs">
+      <DependentUpon>frmColumna.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sistema\frmCantidad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\frmCantidad.Designer.cs">
+      <DependentUpon>frmCantidad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sistema\frmProductosRanking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\frmProductosRanking.Designer.cs">
+      <DependentUpon>frmProductosRanking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ResultadoEntity.cs" />
+    <Compile Include="Strings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Strings.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Fiscal\TipoFacturacion.cs" />
+    <Compile Include="Util\frmImpotarActualizacionFromWebAPI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Util\frmImpotarActualizacionFromWebAPI.Designer.cs">
+      <DependentUpon>frmImpotarActualizacionFromWebAPI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Util\frmImpotarActualizacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Util\frmImpotarActualizacion.Designer.cs">
+      <DependentUpon>frmImpotarActualizacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Util\frmCopiaSeguridad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Util\frmCopiaSeguridad.Designer.cs">
+      <DependentUpon>frmCopiaSeguridad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Util\frmAdministradorPerfiles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Util\frmAdministradorPerfiles.Designer.cs">
+      <DependentUpon>frmAdministradorPerfiles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Informes\frmEstadisticas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Informes\frmEstadisticas.Designer.cs">
+      <DependentUpon>frmEstadisticas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deposito\frmMovimientos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deposito\frmMovimientos.Designer.cs">
+      <DependentUpon>frmMovimientos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRemitos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRemitos.Designer.cs">
+      <DependentUpon>frmRemitos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Mostrador\frmAltaGustos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mostrador\frmAltaGustos.designer.cs">
+      <DependentUpon>frmAltaGustos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Mostrador\frmPago.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mostrador\frmPago.Designer.cs">
+      <DependentUpon>frmPago.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Mostrador\frmPuntoDeVenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mostrador\frmPuntoDeVenta.designer.cs">
+      <DependentUpon>frmPuntoDeVenta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moviles\ABMMoviles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\ABMMoviles.Designer.cs">
+      <DependentUpon>ABMMoviles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moviles\frmBuscarMovil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmBuscarMovil.Designer.cs">
+      <DependentUpon>frmBuscarMovil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moviles\frmCargaMoviles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmCargaMoviles.Designer.cs">
+      <DependentUpon>frmCargaMoviles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moviles\frmCierreMovil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmCierreMovil.Designer.cs">
+      <DependentUpon>frmCierreMovil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moviles\frmMovimientos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmMovimientos.Designer.cs">
+      <DependentUpon>frmMovimientos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moviles\frmMovimientosCierrreMovil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmMovimientosCierrreMovil.Designer.cs">
+      <DependentUpon>frmMovimientosCierrreMovil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moviles\frm_F12_MediosdePago.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frm_F12_MediosdePago.Designer.cs">
+      <DependentUpon>frm_F12_MediosdePago.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmCobroParcial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmCobroParcial.Designer.cs">
+      <DependentUpon>frmCobroParcial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmCobroParcialFecha.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmCobroParcialFecha.Designer.cs">
+      <DependentUpon>frmCobroParcialFecha.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmEntregaProgramada.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmEntregaProgramada.Designer.cs">
+      <DependentUpon>frmEntregaProgramada.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmPagoTarjeta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmPagoTarjeta.Designer.cs">
+      <DependentUpon>frmPagoTarjeta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidoDevuelto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidoDevuelto.Designer.cs">
+      <DependentUpon>frmPedidoDevuelto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmBusquedadePedidos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmBusquedadePedidos.Designer.cs">
+      <DependentUpon>frmBusquedadePedidos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmSeleccionarPromocion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmSeleccionarPromocion.Designer.cs">
+      <DependentUpon>frmSeleccionarPromocion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ImpresionComandas\Print.cs" />
+    <Compile Include="Sistema\ABMProductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\ABMProductos.Designer.cs">
+      <DependentUpon>ABMProductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMSegmentosCalles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMSegmentosCalles.Designer.cs">
+      <DependentUpon>ABMSegmentosCalles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMSubFamilias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMSubFamilias.Designer.cs">
+      <DependentUpon>ABMSubFamilias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMSubZonasEntreCalles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMSubZonasEntreCalles.Designer.cs">
+      <DependentUpon>ABMSubZonasEntreCalles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMZonas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMZonas.Designer.cs">
+      <DependentUpon>ABMZonas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMBancos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\ABMBancos.Designer.cs">
+      <DependentUpon>ABMBancos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Util\frmExportarActualizacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Util\frmExportarActualizacion.Designer.cs">
+      <DependentUpon>frmExportarActualizacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Util\frmPanel_de_Control.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Util\frmPanel_de_Control.Designer.cs">
+      <DependentUpon>frmPanel_de_Control.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\DetalleBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\DetalleBase.Designer.cs">
+      <DependentUpon>DetalleBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\Detalles\frmDetalleFamilia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\Detalles\frmDetalleFamilia.Designer.cs">
+      <DependentUpon>frmDetalleFamilia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\Detalles\frmAgregarBarrio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\Detalles\frmAgregarBarrio.Designer.cs">
+      <DependentUpon>frmAgregarBarrio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ABMs Grales\Detalles\frmImagenesFullScrean.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ABMs Grales\Detalles\frmImagenesFullScrean.Designer.cs">
+      <DependentUpon>frmImagenesFullScrean.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesVD\TextBoxStandardOnlyNumbers.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmAsignarPedidosMovil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmAsignarPedidosMovil.Designer.cs">
+      <DependentUpon>frmAsignarPedidosMovil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Clientes\ABMClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Clientes\ABMClientes.Designer.cs">
+      <DependentUpon>ABMClientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Clientes\frmClientesDetalles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Clientes\frmClientesDetalles.Designer.cs">
+      <DependentUpon>frmClientesDetalles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Clientes\frmNewDomicilio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Clientes\frmNewDomicilio.designer.cs">
+      <DependentUpon>frmNewDomicilio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Clientes\frmNewTarjetas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Clientes\frmNewTarjetas.designer.cs">
+      <DependentUpon>frmNewTarjetas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Clientes\frmNewTelefono.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Clientes\frmNewTelefono.designer.cs">
+      <DependentUpon>frmNewTelefono.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Global.cs" />
+    <Compile Include="Moviles\frmAperturaMoviles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmAperturaMoviles.Designer.cs">
+      <DependentUpon>frmAperturaMoviles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moviles\frmIntervaloRefresco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moviles\frmIntervaloRefresco.Designer.cs">
+      <DependentUpon>frmIntervaloRefresco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmConfirmarCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmConfirmarCliente.Designer.cs">
+      <DependentUpon>frmConfirmarCliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmAgregarDomicilioAlternativo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmAgregarDomicilioAlternativo.Designer.cs">
+      <DependentUpon>frmAgregarDomicilioAlternativo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmAgregarTelefonoAlternativo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmAgregarTelefonoAlternativo.Designer.cs">
+      <DependentUpon>frmAgregarTelefonoAlternativo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmBusquedaProductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmBusquedaProductos.Designer.cs">
+      <DependentUpon>frmBusquedaProductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmGustos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmGustos.Designer.cs">
+      <DependentUpon>frmGustos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmListaClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmListaClientes.Designer.cs">
+      <DependentUpon>frmListaClientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmNuevoPedido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmNuevoPedido.Designer.cs">
+      <DependentUpon>frmNuevoPedido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pedidos\frmPedidos.designer.cs">
+      <DependentUpon>frmPedidos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesVD\GrillaStandard.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ControlesVD\TextBoxStandard.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DetalleZonas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DetalleZonas.Designer.cs">
+      <DependentUpon>DetalleZonas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main.Designer.cs">
+      <DependentUpon>Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sistema\frmIngredientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\frmIngredientes.Designer.cs">
+      <DependentUpon>frmIngredientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sistema\frmDetalleProductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\frmDetalleProductos.Designer.cs">
+      <DependentUpon>frmDetalleProductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="ABMs Grales\ABMSistemasReceptores.resx">
+      <DependentUpon>ABMSistemasReceptores.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\ABMBonos.resx">
+      <DependentUpon>ABMBonos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\ABMBarrios.resx">
+      <DependentUpon>ABMBarrios.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\ABMBase.resx">
+      <DependentUpon>ABMBase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\ABMCalles.resx">
+      <DependentUpon>ABMCalles.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\ABMEntidadesFinancieras.resx">
+      <DependentUpon>ABMEntidadesFinancieras.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\ABMFamilias.resx">
+      <DependentUpon>ABMFamilias.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\ABMMediosdePago.resx">
+      <DependentUpon>ABMMediosdePago.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CajaChicaYGastos\frmCaja.resx">
+      <DependentUpon>frmCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CajaChicaYGastos\frmCierreCaja.resx">
+      <DependentUpon>frmCierreCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CajaChicaYGastos\frmConsultarMovimientos.resx">
+      <DependentUpon>frmConsultarMovimientos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CajaChicaYGastos\frmCambiarMontoInicial.resx">
+      <DependentUpon>frmCambiarMontoInicial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CajaChicaYGastos\frmMovimientosXCaja.resx">
+      <DependentUpon>frmMovimientosXCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CajaChicaYGastos\frmNuevoEgreso.resx">
+      <DependentUpon>frmNuevoEgreso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CajaChicaYGastos\frmNuevoIngreso.resx">
+      <DependentUpon>frmNuevoIngreso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CajaChicaYGastos\frmMsgForm.resx">
+      <DependentUpon>frmMsgForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deposito\frmActualizacionStockNoEncontradosYDuplicados.resx">
+      <DependentUpon>frmActualizacionStockNoEncontradosYDuplicados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deposito\frmActualizacionStockTotales.resx">
+      <DependentUpon>frmActualizacionStockTotales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deposito\frmActualizarStockExcel.resx">
+      <DependentUpon>frmActualizarStockExcel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deposito\frmAperturaBaldes.resx">
+      <DependentUpon>frmAperturaBaldes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deposito\frmMovimientosRTF.resx">
+      <DependentUpon>frmMovimientosRTF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCambiarConexion.resx">
+      <DependentUpon>frmCambiarConexion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSegundoNivelLogin.resx">
+      <DependentUpon>frmSegundoNivelLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCambioPassword.resx">
+      <DependentUpon>frmCambioPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deposito\frmConsultaRetiros.resx">
+      <DependentUpon>frmConsultaRetiros.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deposito\frmRetiroBusqueda.resx">
+      <DependentUpon>frmRetiroBusqueda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deposito\frmRetiros.resx">
+      <DependentUpon>frmRetiros.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmNuevoTexto.resx">
+      <DependentUpon>frmNuevoTexto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmWaitImport.resx">
+      <DependentUpon>frmWaitImport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Informes\frmPagosOnline.resx">
+      <DependentUpon>frmPagosOnline.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Informes\frmInformeBonos.resx">
+      <DependentUpon>frmInformeBonos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IconosSmall.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>IconosSmall.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Informes\frmInformeRetiros.resx">
+      <DependentUpon>frmInformeRetiros.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Iconos.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Iconos.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Informes\frmPrevisualizacion.resx">
+      <DependentUpon>frmPrevisualizacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Maps\frmBingMap.resx">
+      <DependentUpon>frmBingMap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Maps\frmMapsV8.resx">
+      <DependentUpon>frmMapsV8.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mostrador\frmBono.resx">
+      <DependentUpon>frmBono.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mostrador\frmDevoluciones.resx">
+      <DependentUpon>frmDevoluciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mostrador\frmMensajePendientes.resx">
+      <DependentUpon>frmMensajePendientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frmPlanillasCierre.resx">
+      <DependentUpon>frmPlanillasCierre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frmDetallePedido.resx">
+      <DependentUpon>frmDetallePedido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frmPlanillas.resx">
+      <DependentUpon>frmPlanillas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmBusquedaProductosRanking.resx">
+      <DependentUpon>frmBusquedaProductosRanking.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmPagoMixto.resx">
+      <DependentUpon>frmPagoMixto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmPedidoPromoSeleccion.resx">
+      <DependentUpon>frmPedidoPromoSeleccion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmPedidoCombo.resx">
+      <DependentUpon>frmPedidoCombo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmPedidoPromo.resx">
+      <DependentUpon>frmPedidoPromo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmPedidoRetiros.resx">
+      <DependentUpon>frmPedidoRetiros.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmPedidosProgramados.resx">
+      <DependentUpon>frmPedidosProgramados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sistema\ABMPromociones.resx">
+      <DependentUpon>ABMPromociones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sistema\ABMPromocionesDetalle.resx">
+      <DependentUpon>ABMPromocionesDetalle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Clientes\frmBuscarCliente.resx">
+      <DependentUpon>frmBuscarCliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCambioLogin.resx">
+      <DependentUpon>frmCambioLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frmAutorizar.resx">
+      <DependentUpon>frmAutorizar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CajaChicaYGastos\frmGastos.resx">
+      <DependentUpon>frmGastos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmAgregarCalle.resx">
+      <DependentUpon>frmAgregarCalle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sistema\ABMUsuarios.resx">
+      <DependentUpon>ABMUsuarios.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sistema\frmColumna.resx">
+      <DependentUpon>frmColumna.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sistema\frmCantidad.resx">
+      <DependentUpon>frmCantidad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sistema\frmProductosRanking.resx">
+      <DependentUpon>frmProductosRanking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Strings.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Strings.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Util\frmImpotarActualizacionFromWebAPI.resx">
+      <DependentUpon>frmImpotarActualizacionFromWebAPI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Util\frmImpotarActualizacion.resx">
+      <DependentUpon>frmImpotarActualizacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Util\frmCopiaSeguridad.resx">
+      <DependentUpon>frmCopiaSeguridad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Util\frmAdministradorPerfiles.resx">
+      <DependentUpon>frmAdministradorPerfiles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Informes\frmEstadisticas.resx">
+      <DependentUpon>frmEstadisticas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deposito\frmMovimientos.resx">
+      <DependentUpon>frmMovimientos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRemitos.resx">
+      <DependentUpon>frmRemitos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mostrador\frmAltaGustos.resx">
+      <DependentUpon>frmAltaGustos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mostrador\frmPago.resx">
+      <DependentUpon>frmPago.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mostrador\frmPuntoDeVenta.resx">
+      <DependentUpon>frmPuntoDeVenta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\ABMMoviles.resx">
+      <DependentUpon>ABMMoviles.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frmBuscarMovil.resx">
+      <DependentUpon>frmBuscarMovil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frmCargaMoviles.resx">
+      <DependentUpon>frmCargaMoviles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frmCierreMovil.resx">
+      <DependentUpon>frmCierreMovil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frmMovimientos.resx">
+      <DependentUpon>frmMovimientos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frmMovimientosCierrreMovil.resx">
+      <DependentUpon>frmMovimientosCierrreMovil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frm_F12_MediosdePago.resx">
+      <DependentUpon>frm_F12_MediosdePago.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmCobroParcial.resx">
+      <DependentUpon>frmCobroParcial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmCobroParcialFecha.resx">
+      <DependentUpon>frmCobroParcialFecha.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmEntregaProgramada.resx">
+      <DependentUpon>frmEntregaProgramada.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmPagoTarjeta.resx">
+      <DependentUpon>frmPagoTarjeta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmPedidoDevuelto.resx">
+      <DependentUpon>frmPedidoDevuelto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmBusquedadePedidos.resx">
+      <DependentUpon>frmBusquedadePedidos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmSeleccionarPromocion.resx">
+      <DependentUpon>frmSeleccionarPromocion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sistema\ABMProductos.resx">
+      <DependentUpon>ABMProductos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\ABMSegmentosCalles.resx">
+      <DependentUpon>ABMSegmentosCalles.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\ABMSubFamilias.resx">
+      <DependentUpon>ABMSubFamilias.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\ABMSubZonasEntreCalles.resx">
+      <DependentUpon>ABMSubZonasEntreCalles.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\ABMZonas.resx">
+      <DependentUpon>ABMZonas.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\ABMBancos.resx">
+      <DependentUpon>ABMBancos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Util\frmExportarActualizacion.resx">
+      <DependentUpon>frmExportarActualizacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Util\frmPanel_de_Control.resx">
+      <DependentUpon>frmPanel_de_Control.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\DetalleBase.resx">
+      <DependentUpon>DetalleBase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\Detalles\frmDetalleFamilia.resx">
+      <DependentUpon>frmDetalleFamilia.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ABMs Grales\Detalles\frmImagenesFullScrean.resx">
+      <DependentUpon>frmImagenesFullScrean.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frmAsignarPedidosMovil.resx">
+      <DependentUpon>frmAsignarPedidosMovil.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Clientes\ABMClientes.resx">
+      <DependentUpon>ABMClientes.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Clientes\frmClientesDetalles.resx">
+      <DependentUpon>frmClientesDetalles.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Clientes\frmNewDomicilio.resx">
+      <DependentUpon>frmNewDomicilio.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Clientes\frmNewTarjetas.resx">
+      <DependentUpon>frmNewTarjetas.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Clientes\frmNewTelefono.resx">
+      <DependentUpon>frmNewTelefono.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frmAperturaMoviles.resx">
+      <DependentUpon>frmAperturaMoviles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moviles\frmIntervaloRefresco.resx">
+      <DependentUpon>frmIntervaloRefresco.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmConfirmarCliente.resx">
+      <DependentUpon>frmConfirmarCliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmAgregarDomicilioAlternativo.resx">
+      <DependentUpon>frmAgregarDomicilioAlternativo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmAgregarTelefonoAlternativo.resx">
+      <DependentUpon>frmAgregarTelefonoAlternativo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmBusquedaProductos.resx">
+      <DependentUpon>frmBusquedaProductos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmGustos.resx">
+      <DependentUpon>frmGustos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmListaClientes.resx">
+      <DependentUpon>frmListaClientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmNuevoPedido.resx">
+      <DependentUpon>frmNuevoPedido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pedidos\frmPedidos.resx">
+      <DependentUpon>frmPedidos.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DetalleZonas.resx">
+      <DependentUpon>DetalleZonas.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main.resx">
+      <DependentUpon>Main.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sistema\frmIngredientes.resx">
+      <DependentUpon>frmIngredientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sistema\frmDetalleProductos.resx">
+      <DependentUpon>frmDetalleProductos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+      <TransformOnBuild>true</TransformOnBuild>
+    </None>
+    <None Include="App.Debug.config">
+      <DependentUpon>App.config</DependentUpon>
+      <IsTransformFile>true</IsTransformFile>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="App.Release.config">
+      <DependentUpon>App.config</DependentUpon>
+      <IsTransformFile>true</IsTransformFile>
+    </None>
+    <None Include="Fiscal\FiscalInfo.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>FiscalInfo.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="packages.config" />
+    <Content Include="Maps\Direcctions.html">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Maps\Map.html">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Plantillas\NOTA_DE_PEDIDO_VENETO.xls">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <None Include="Properties\DataSources\VenetoDigital.EF.Banco.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Barrio.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Caja.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Calle.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Cliente+ColoresAdvertencia.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Cliente.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Concepto.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Configuracion.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Deposito.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Domicilio.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.entidadesVenetoDigital.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.EntidadFinanciera.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.EstadoPedido.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Familia.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.FormaDePago.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.HistorialStock.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Ingrediente.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Localidad.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.MenuControl.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Merma.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Movil.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.MovimientoCajaMovil.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Pais.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Pedido.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.PedidoItem.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.PedidoItemGusto.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.PedidoPago.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.PedidoPromocion.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.PedidoTarjetaDeCredito.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.PedidoTipo.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Pedido_Log.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Perfil.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Precio.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Producto.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Promocion.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Provincia.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Rechazo.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Remito.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.SegmentoCalles.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Stock.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.StockUnico.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.SubFamilia.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.SubZonaEntreCalles.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.TarjetaDeCredito.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Telefono.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.TipoDomicilio.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.TipoLista.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.TipoLog.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.TipoMovimiento.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.TipoTelefono.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Usuario.datasource" />
+    <None Include="Properties\DataSources\VenetoDigital.EF.Zona.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Seteos.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Seteos.settings</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\259.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\54.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\209.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\8521.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\201.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\59.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\193.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\76.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\111.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\90.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\47.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\258.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BUSCAR.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aceptar.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\salir.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wi0122-32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\app.manifest" />
+    <None Include="Resources\Cargando.gif" />
+    <None Include="Resources\email.jpg" />
+    <None Include="Resources\120px-Icono_herramientas.gif" />
+    <None Include="Resources\fondoPrincipal.jpg" />
+    <None Include="Resources\205.ico" />
+    <None Include="Resources\183.ico" />
+    <None Include="Resources\93.ico" />
+    <None Include="Resources\94.ico" />
+    <None Include="Resources\ice_cream_flavors.png" />
+    <None Include="Resources\fondo2.jpg" />
+    <None Include="Resources\292.ico" />
+    <None Include="Resources\61.ico" />
+    <None Include="Resources\GoogleMaps.png" />
+    <None Include="Resources\GoogleMaps.ico" />
+    <None Include="Resources\GoogleMaps2.jpg" />
+    <None Include="Resources\GoogleMaps2.ico" />
+    <None Include="Resources\alert.png" />
+    <None Include="Resources\167.ico" />
+    <None Include="Resources\165.ico" />
+    <None Include="Resources\728.GIF" />
+    <Content Include="logoIco32x32.ico" />
+    <Content Include="logoIco48x48.ico" />
+    <Content Include="LogoIco60x60.ico" />
+    <None Include="Resources\43-32.png" />
+    <None Include="Resources\03_clock-24.png" />
+    <None Include="Resources\1449985644_table-export.png" />
+    <None Include="Resources\1449990083_product.png" />
+    <None Include="Resources\1465629163_gnome-keyring-manager.png" />
+    <None Include="Resources\2star.png" />
+    <None Include="Resources\3star.png" />
+    <None Include="Resources\1star.png" />
+    <None Include="Resources\2993694_brand_brands_excel_logo_logos_icon.png" />
+    <None Include="Resources\2993694_brand_brands_excel_logo_logos_icon1.png" />
+    <None Include="Resources\2993694_brand_brands_excel_logo_logos_icon2.png" />
+    <None Include="Resources\2993694_brand_brands_excel_logo_logos_icon %281%29.png" />
+    <None Include="Resources\79426_right_stock_icon.png" />
+    <None Include="Resources\61439_minus_icon.png" />
+    <Content Include="Resources\85.ico" />
+    <None Include="Resources\dollar.png" />
+    <None Include="Resources\cerrar.ico" />
+    <None Include="Resources\barrasAscendente.png" />
+    <None Include="Resources\GMapa.png" />
+    <None Include="Resources\cancel.png" />
+    <None Include="Resources\cancelar.png" />
+    <None Include="Resources\GMapa2.png" />
+    <None Include="Resources\ClientInfo.png" />
+    <None Include="Resources\ClientInfo32x32.png" />
+    <None Include="Resources\ClientInfo26x26.png" />
+    <None Include="Resources\EditPedido.png" />
+    <None Include="Resources\Facturar32x32.png" />
+    <None Include="Resources\Imprimir32x32.png" />
+    <None Include="Resources\forbidden_out_go_back-32.png" />
+    <None Include="Resources\close-circle-red-32.png" />
+    <None Include="Resources\cash_register.png" />
+    <None Include="Resources\BuscarPersona.png" />
+    <None Include="Resources\BuscarPersonaSmall.png" />
+    <None Include="Resources\info-20.png" />
+    <None Include="Resources\ic_fullscreen_48px-20.png" />
+    <None Include="Resources\base_connect-24.png" />
+    <None Include="Resources\alert16x16.png" />
+    <None Include="Resources\detail16x16.png" />
+    <None Include="Resources\detail16x16_red.png" />
+    <None Include="Resources\comanda.png" />
+    <None Include="Resources\desPreparar.png" />
+    <None Include="Resources\EditarPedido.png" />
+    <None Include="Resources\CancelarPedido.png" />
+    <None Include="Resources\Agendar.png" />
+    <None Include="Resources\Clock.png" />
+    <None Include="Resources\Factura1.png" />
+    <None Include="Resources\Factura2.png" />
+    <None Include="Resources\BuscarCliente.png" />
+    <None Include="Resources\InfoCliente.png" />
+    <None Include="Resources\Clock2.png" />
+    <None Include="Resources\BuscarCliente24.png" />
+    <None Include="Resources\InfoCliente24.png" />
+    <None Include="Resources\Factura3.png" />
+    <None Include="Resources\bm3.png" />
+    <None Include="Resources\cloud.png" />
+    <None Include="Resources\iconfinder_excel_272709.png" />
+    <None Include="Resources\iconfinder_excel_2727091.png" />
+    <None Include="Resources\iconfinder_excel_272703.png" />
+    <None Include="Resources\85324_file_warning_icon.png" />
+    <Content Include="Resources\logo.jpg" />
+    <None Include="Resources\untitled.bmp" />
+    <None Include="Resources\SinImagen.jpg" />
+    <None Include="Seteos.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Seteos.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="VenetoDigital.UI_1_TemporaryKey.pfx" />
+    <None Include="VenetoDigital.UI_TemporaryKey.pfx" />
+    <None Include="Resources\money.png" />
+    <None Include="Resources\teclado1.jpg" />
+    <None Include="Resources\preloader.GIF" />
+    <None Include="Resources\logo2.png" />
+    <None Include="Resources\logo.png" />
+    <None Include="Resources\print.bmp" />
+    <None Include="Resources\print.ico" />
+    <None Include="Resources\print1.ico" />
+    <None Include="Resources\prices.png" />
+    <None Include="Resources\retornar.png" />
+    <None Include="Resources\precios.png" />
+    <None Include="Resources\pedido.png" />
+    <None Include="Resources\preciosIco.ico" />
+    <Content Include="Resources\logoEsfera.png" />
+    <None Include="Resources\Refresh32x32.png" />
+    <None Include="Resources\return32.png" />
+    <None Include="Resources\return16.png" />
+    <None Include="Resources\refresh02.png" />
+    <None Include="Resources\NuevoPedido.png" />
+    <None Include="Resources\Mapa.png" />
+    <None Include="Resources\Printer.png" />
+    <None Include="Resources\system.png" />
+    <None Include="Resources\MasAdd.png" />
+    <None Include="Resources\Totales.jpg" />
+    <None Include="Resources\Totales1.jpg" />
+    <Content Include="Resources\veneto.ico" />
+    <None Include="Resources\veneto2.jpg" />
+    <None Include="Resources\Wait-frmPago.gif" />
+    <None Include="Resources\Wait-frmPago2.gif" />
+    <None Include="Resources\Wait-frmPago3.gif" />
+    <None Include="Resources\VerPrecios.png" />
+    <Content Include="veneto.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="ControlesVD\ControlesWPF\BingMap.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="ControlesVD\ControlesWPF\PadNumericoSoloNumeros.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesVD\ControlesWPF\PadNumerico.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <PublishFile Include="veneto.ico">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Images\SubZonasEC\" />
+    <Folder Include="Images\Zonas\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\VenetoDigital.CrossCutting.Security\VenetoDigital.CrossCutting.Security.csproj">
+      <Project>{1108aeb2-b852-4cb6-8680-cc03b64f53e9}</Project>
+      <Name>VenetoDigital.CrossCutting.Security</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VenetoDigital.EF\VenetoDigital.EF.csproj">
+      <Project>{522B88D2-AC0F-47F3-8EF6-7A4A32A46501}</Project>
+      <Name>VenetoDigital.EF</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VenetoDigital.Fiscal.Entities\VenetoDigital.Fiscal.Entities.csproj">
+      <Project>{bf73ac7a-fba3-442e-b96c-b04255b72ff4}</Project>
+      <Name>VenetoDigital.Fiscal.Entities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VenetoDigital.Logica\VenetoDigital.Busines.csproj">
+      <Project>{4A24277D-887D-4C61-8FED-DF0B117355C3}</Project>
+      <Name>VenetoDigital.Busines</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="EPSON_Impresora_Fiscal">
+      <Guid>{800B2BBF-BCEE-44C3-B1A3-590518201143}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Habilite la restauración del paquete NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.VisualStudio.SlowCheetah.4.0.50\build\Microsoft.VisualStudio.SlowCheetah.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.VisualStudio.SlowCheetah.4.0.50\build\Microsoft.VisualStudio.SlowCheetah.targets'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\Microsoft.VisualStudio.SlowCheetah.4.0.50\build\Microsoft.VisualStudio.SlowCheetah.targets" Condition="Exists('..\packages\Microsoft.VisualStudio.SlowCheetah.4.0.50\build\Microsoft.VisualStudio.SlowCheetah.targets')" />
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

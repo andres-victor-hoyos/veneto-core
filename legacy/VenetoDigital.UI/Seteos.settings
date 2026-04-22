@@ -1,0 +1,33 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="VenetoDigital.UI" GeneratedClassName="Seteos">
+  <Profiles />
+  <Settings>
+    <Setting Name="ServidorDeTickets" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="FiscalPuerto" Type="System.String" Scope="User">
+      <Value Profile="(Default)">COM2</Value>
+    </Setting>
+    <Setting Name="IsESCPOS" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="ComandaDesdeFiscal" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="messagesOn" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="CoordenadasSuc" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">-31.666988;-60.763412</Value>
+    </Setting>
+    <Setting Name="PuertoLed" Type="System.String" Scope="User">
+      <Value Profile="(Default)">COM2</Value>
+    </Setting>
+    <Setting Name="LedActivo" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="ImpresoraComandas" Type="System.String" Scope="User">
+      <Value Profile="(Default)">\\\\delivery-kento\\nueva</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

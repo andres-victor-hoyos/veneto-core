@@ -1,0 +1,27 @@
+﻿<UserControl x:Class="VenetoDigital.UI.ControlesVD.ControlesWPF.PadNumerico"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             mc:Ignorable="d" 
+            d:DesignHeight="300" d:DesignWidth="300">
+    <Grid Height="212" Width="221">
+        <Button Content="1" Height="33" HorizontalAlignment="Left" Margin="12,51,0,0" Name="btn1" VerticalAlignment="Top" Width="45" Click="btn1_Click" />
+        <Button Content="2" Height="33" HorizontalAlignment="Left" Margin="63,51,0,0" Name="btn2" VerticalAlignment="Top" Width="45" Click="btn2_Click" />
+        <Button Content="3" Height="33" HorizontalAlignment="Left" Margin="114,51,0,0" Name="btn3" VerticalAlignment="Top" Width="45" Click="btn3_Click" />
+        <Button Content="4" Height="33" HorizontalAlignment="Left" Margin="12,0,0,89" Name="btn4" VerticalAlignment="Bottom" Width="45" Click="btn4_Click" />
+        <Button Content="5" Height="33" HorizontalAlignment="Left" Margin="63,90,0,0" Name="btn5" VerticalAlignment="Top" Width="45" Click="btn5_Click" />
+        <Button Content="6" Height="33" HorizontalAlignment="Left" Margin="114,90,0,0" Name="btn6" VerticalAlignment="Top" Width="45" Click="btn6_Click" />
+        <Button Content="7" Height="33" HorizontalAlignment="Left" Margin="12,129,0,0" Name="btn7" VerticalAlignment="Top" Width="45" Click="btn7_Click" />
+        <Button Content="8" Height="33" HorizontalAlignment="Left" Margin="63,129,0,0" Name="btn8" VerticalAlignment="Top" Width="45" Click="btn8_Click" />
+        <Button Content="9" Height="33" HorizontalAlignment="Left" Margin="114,129,0,0" Name="btn9" VerticalAlignment="Top" Width="45" Click="btn9_Click" />
+        <Button Content="0" Height="33" HorizontalAlignment="Left" Margin="12,168,0,0" Name="btn0" VerticalAlignment="Top" Width="96" Click="btn0_Click" />
+        <Button Content="." Height="33" HorizontalAlignment="Left" Margin="114,168,0,0" Name="btnPunto" VerticalAlignment="Top" Width="45" Click="btnPunto_Click" />
+        <Button Height="33" HorizontalAlignment="Left" Margin="12,12,0,0" Name="btnEsc" VerticalAlignment="Top" Width="45" Content="Esc" Click="btnEsc_Click" />
+        <Button Content="/" Height="33" HorizontalAlignment="Left" Margin="63,12,0,0" Name="btnDividir" VerticalAlignment="Top" Width="45" Click="btnDividir_Click" />
+        <Button Content="*" Height="33" HorizontalAlignment="Left" Margin="114,12,0,0" Name="btnMultiplicar" VerticalAlignment="Top" Width="45" Click="btnMultiplicar_Click" />
+        <Button Content="-" Height="33" HorizontalAlignment="Left" Margin="165,12,0,0" Name="btnRestar" VerticalAlignment="Top" Width="45" Click="btnRestar_Click" />
+        <Button Content="+" Height="72" HorizontalAlignment="Left" Margin="165,51,0,0" Name="btnSumar" VerticalAlignment="Top" Width="45" Click="btnSumar_Click" />
+        <Button Content="Enter" Height="72" HorizontalAlignment="Left" Margin="165,0,0,11" Name="btnEnter" VerticalAlignment="Bottom" Width="45" Click="btnEnter_Click" />
+    </Grid>
+</UserControl>

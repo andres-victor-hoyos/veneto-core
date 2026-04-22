@@ -1,0 +1,45 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="VenetoDigital.UI.Fiscal" GeneratedClassName="FiscalInfo">
+  <Profiles />
+  <Settings>
+    <Setting Name="IngresosBrutos" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Ing. Brutos: 921-743358-3</Value>
+    </Setting>
+    <Setting Name="DomicilioComercial" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Av. 7 de  Marzo 2184 (3016) Santo Tome</Value>
+    </Setting>
+    <Setting Name="Title" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Helados Veneto</Value>
+    </Setting>
+    <Setting Name="BusinessName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Veneto SA</Value>
+    </Setting>
+    <Setting Name="Telefono" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Tel: 4746555 / 4743771</Value>
+    </Setting>
+    <Setting Name="InicioActividades" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Inicio Actividades: 12/05/1986</Value>
+    </Setting>
+    <Setting Name="RegimenImpositivo" Type="System.String" Scope="User">
+      <Value Profile="(Default)">IVA: Responsable Inscripto</Value>
+    </Setting>
+    <Setting Name="TipoFactura" Type="System.String" Scope="User">
+      <Value Profile="(Default)">FACTURA B</Value>
+    </Setting>
+    <Setting Name="CuitLong" Type="System.Int64" Scope="User">
+      <Value Profile="(Default)">30612557116</Value>
+    </Setting>
+    <Setting Name="PuntoVentaShort" Type="System.Int16" Scope="User">
+      <Value Profile="(Default)">25</Value>
+    </Setting>
+    <Setting Name="TipoFacturacion" Type="System.Int16" Scope="User">
+      <Value Profile="(Default)">0</Value>
+    </Setting>
+    <Setting Name="FiscalModo" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Entrenamiento</Value>
+    </Setting>
+    <Setting Name="ServicioDeAfip" Type="System.String" Scope="User">
+      <Value Profile="(Default)">wsfe</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
