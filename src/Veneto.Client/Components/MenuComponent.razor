@@ -1,0 +1,143 @@
+@using MudBlazor
+@code {
+    private List<MenuItem> MenuItems = new()
+    {
+        new MenuItem("Global", new List<MenuItem>{
+            new MenuItem("Login", "/login"),
+            new MenuItem("Cambiar Password", "/cambiar-password"),
+            new MenuItem("Buscar Actualizaciones", "/actualizar"),
+            new MenuItem("Salir del Sistema", "/salir")
+        }),
+        new MenuItem("Sistema", new List<MenuItem>{
+            new MenuItem("Configuraciones Generales", new List<MenuItem>{
+                new MenuItem("Familias", "/familias"),
+                new MenuItem("Sub-Familias", "/subfamilias"),
+                new MenuItem("Medios de Pago", "/medios-pago"),
+                new MenuItem("Administracion Zonas", new List<MenuItem>{
+                    new MenuItem("Zonas", "/zonas"),
+                    new MenuItem("Barrios", "/barrios"),
+                    new MenuItem("SubZonas entre Calles", "/subzonas-calles"),
+                    new MenuItem("Segmentos Calles", "/segmentos-calles"),
+                    new MenuItem("Calles", "/calles")
+                }),
+                new MenuItem("Bancos", "/bancos"),
+                new MenuItem("Entidades Financieras", "/entidades-financieras")
+            }),
+            new MenuItem("Clientes", "/clientes"),
+            new MenuItem("Moviles", "/moviles"),
+            new MenuItem("Productos", "/productos"),
+            new MenuItem("Usuarios", "/usuarios"),
+            new MenuItem("Promociones", "/promociones"),
+            new MenuItem("Ranking de Productos", "/ranking-productos"),
+            new MenuItem("Emisores de Bonos", "/emisores-bonos"),
+            new MenuItem("Sistemas Receptores de Pedidos", "/sistemas-receptores-pedidos")
+        }),
+        new MenuItem("Delivery", new List<MenuItem>{
+            new MenuItem("Recepción de Pedidos", "/recepcion-pedidos"),
+            new MenuItem("Asignar Pedidos a Móvil", "/asignar-pedidos"),
+            new MenuItem("Pedidos Entregados", "/pedidos-entregados"),
+            new MenuItem("Movil", new List<MenuItem>{
+                new MenuItem("Apertura", "/movil-apertura"),
+                new MenuItem("Movimientos/Cierre", "/movil-cierre")
+            }),
+            new MenuItem("Planillas", new List<MenuItem>{
+                new MenuItem("Cierre", "/planillas-cierre")
+            }),
+            new MenuItem("Buscar Direccion Internet", "/buscar-direccion")
+        }),
+        new MenuItem("Depósito", new List<MenuItem>{
+            new MenuItem("Stock de Mercaderia", new List<MenuItem>{
+                new MenuItem("Nota de Pedido", "/nota-pedido"),
+                new MenuItem("Actualizar Stock", "/actualizar-stock"),
+                new MenuItem("Ver Remitos Ingresados", "/remitos"),
+                new MenuItem("Actualizar Stock desde Excel", "/actualizar-stock-excel")
+            }),
+            new MenuItem("Retiros", new List<MenuItem>{
+                new MenuItem("Retiro de Mercaderias", "/retiro-mercaderias")
+            }),
+            new MenuItem("Movimiento entre Depósitos", "/movimiento-depositos")
+        }),
+        new MenuItem("Facturación", new List<MenuItem>{
+            new MenuItem("Mostrador", "/mostrador"),
+            new MenuItem("Caja", "/caja"),
+            new MenuItem("Movimientos de Caja", "/movimientos-caja"),
+            new MenuItem("Devoluciones", "/devoluciones")
+        }),
+        new MenuItem("Informes", new List<MenuItem>{
+            new MenuItem("Informe retiros de mercaderias", "/informe-retiros"),
+            new MenuItem("Estadisticas", "/estadisticas"),
+            new MenuItem("Listado de Bonos", "/listado-bonos"),
+            new MenuItem("Resumen de ventas con otros sistemas", "/pagos-online")
+        }),
+        new MenuItem("Util", new List<MenuItem>{
+            new MenuItem("Base de Datos", "/base-datos"),
+            new MenuItem("Datos Externos", new List<MenuItem>{
+                new MenuItem("Exportar", new List<MenuItem>{
+                    new MenuItem("Actualización a Sucursales", "/actualizacion-sucursales")
+                }),
+                new MenuItem("Importar", new List<MenuItem>{
+                    new MenuItem("Desde Archivo Local", "/importar-local"),
+                    new MenuItem("Desde Nube", "/importar-nube")
+                })
+            }),
+            new MenuItem("Parámetros", "/parametros"),
+            new MenuItem("Administrador de Perfiles", "/admin-perfiles")
+        }),
+        new MenuItem("Ventanas", "/ventanas")
+    };
+
+    public class MenuItem
+    {
+        public string Title { get; set; }
+        public string? Route { get; set; }
+        public List<MenuItem>? Children { get; set; }
+        public MenuItem(string title, string? route = null)
+        {
+            Title = title;
+            Route = route;
+        }
+        public MenuItem(string title, List<MenuItem> children)
+        {
+            Title = title;
+            Children = children;
+        }
+    }
+}
+
+<MudNavMenu>
+    @foreach (var item in MenuItems)
+    {
+        @* Render recursively *@
+        @RenderMenuItem(item)
+    }
+</MudNavMenu>
+
+@code {
+    RenderFragment RenderMenuItem(MenuItem item) => builder =>
+    {
+        if (item.Children != null && item.Children.Any())
+        {
+            builder.OpenComponent<MudNavGroup>(0);
+            builder.AddAttribute(1, "Text", item.Title);
+            builder.AddAttribute(2, "ChildContent", (RenderFragment)(childBuilder =>
+            {
+                foreach (var child in item.Children)
+                {
+                    childBuilder.AddContent(3, RenderMenuItem(child));
+                }
+            }));
+            builder.CloseComponent();
+        }
+        else
+        {
+            builder.OpenComponent<MudNavLink>(4);
+            builder.AddAttribute(5, "Href", item.Route ?? "/notfound");
+            builder.AddAttribute(6, "Match", NavLinkMatch.All);
+            builder.AddAttribute(7, "ChildContent", (RenderFragment)(childBuilder =>
+            {
+                childBuilder.AddContent(8, item.Title);
+            }));
+            builder.CloseComponent();
+        }
+    };
+}

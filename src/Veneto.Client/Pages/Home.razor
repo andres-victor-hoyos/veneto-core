@@ -1,0 +1,128 @@
+﻿@page "/"
+@using MudBlazor
+
+<PageTitle>Inicio</PageTitle>
+
+<MudContainer MaxWidth="MaxWidth.Large" Class="mt-8">
+	<MudText Typo="Typo.h3" GutterBottom="true">Bienvenido a Veneto Digital</MudText>
+	<MudText Typo="Typo.body1" Class="mb-4">
+		Esta es la nueva versión web de la aplicación, desarrollada con Blazor y MudBlazor.<br />
+		Accede a los módulos principales desde el menú lateral o desde aquí:
+	</MudText>
+	<MudGrid Gutter="true">
+		<MudItem xs="12" sm="6" md="4">
+			<MudCard Style="height:100%">
+				<MudCardHeader>
+					<MudAvatar Icon="Icons.Material.Filled.Person" Color="Color.Primary" />
+					<MudText Typo="Typo.h6">Global</MudText>
+				</MudCardHeader>
+				<MudCardContent>
+					<MudText>Login, Cambiar Password, Actualizar, Salir</MudText>
+				</MudCardContent>
+				<MudCardActions>
+					<MudButton Variant="Variant.Filled" Color="Color.Primary" Href="/login">Ir a Login</MudButton>
+				</MudCardActions>
+			</MudCard>
+		</MudItem>
+		<MudItem xs="12" sm="6" md="4">
+			<MudCard Style="height:100%">
+				<MudCardHeader>
+					<MudAvatar Icon="Icons.Material.Filled.Settings" Color="Color.Secondary" />
+					<MudText Typo="Typo.h6">Sistema</MudText>
+				</MudCardHeader>
+				<MudCardContent>
+					<MudText>Configuraciones Generales, Clientes, Móviles, Productos, Usuarios, Promociones, Ranking, Bonos, Receptores de Pedidos</MudText>
+				</MudCardContent>
+				<MudCardActions>
+					<MudButton Variant="Variant.Filled" Color="Color.Secondary" Href="/familias">Ir a Sistema</MudButton>
+				</MudCardActions>
+			</MudCard>
+		</MudItem>
+		<MudItem xs="12" sm="6" md="4">
+			<MudCard Style="height:100%">
+				<MudCardHeader>
+					<MudAvatar Icon="Icons.Material.Filled.LocalShipping" Color="Color.Info" />
+					<MudText Typo="Typo.h6">Delivery</MudText>
+				</MudCardHeader>
+				<MudCardContent>
+					<MudText>Recepción y Asignación de Pedidos, Movil, Planillas, Buscar Dirección</MudText>
+				</MudCardContent>
+				<MudCardActions>
+					<MudButton Variant="Variant.Filled" Color="Color.Info" Href="/recepcion-pedidos">Ir a Delivery</MudButton>
+				</MudCardActions>
+			</MudCard>
+		</MudItem>
+		<MudItem xs="12" sm="6" md="4">
+			<MudCard Style="height:100%">
+				<MudCardHeader>
+					<MudAvatar Icon="Icons.Material.Filled.Inventory" Color="Color.Warning" />
+					<MudText Typo="Typo.h6">Depósito</MudText>
+				</MudCardHeader>
+				<MudCardContent>
+					<MudText>Stock, Nota de Pedido, Movimientos, Remitos, Retiros, Movimiento entre Depósitos</MudText>
+				</MudCardContent>
+				<MudCardActions>
+					<MudButton Variant="Variant.Filled" Color="Color.Warning" Href="/nota-pedido">Ir a Depósito</MudButton>
+				</MudCardActions>
+			</MudCard>
+		</MudItem>
+		<MudItem xs="12" sm="6" md="4">
+			<MudCard Style="height:100%">
+				<MudCardHeader>
+					<MudAvatar Icon="Icons.Material.Filled.PointOfSale" Color="Color.Success" />
+					<MudText Typo="Typo.h6">Facturación</MudText>
+				</MudCardHeader>
+				<MudCardContent>
+					<MudText>Mostrador, Caja, Movimientos de Caja, Devoluciones</MudText>
+				</MudCardContent>
+				<MudCardActions>
+					<MudButton Variant="Variant.Filled" Color="Color.Success" Href="/mostrador">Ir a Facturación</MudButton>
+				</MudCardActions>
+			</MudCard>
+		</MudItem>
+		<MudItem xs="12" sm="6" md="4">
+			<MudCard Style="height:100%">
+				<MudCardHeader>
+					<MudAvatar Icon="Icons.Material.Filled.Assessment" Color="Color.Tertiary" />
+					<MudText Typo="Typo.h6">Informes</MudText>
+				</MudCardHeader>
+				<MudCardContent>
+					<MudText>Retiros, Estadísticas, Listado de Bonos, Pagos Online</MudText>
+				</MudCardContent>
+				<MudCardActions>
+					<MudButton Variant="Variant.Filled" Color="Color.Tertiary" Href="/informe-retiros">Ir a Informes</MudButton>
+				</MudCardActions>
+			</MudCard>
+		</MudItem>
+		<MudItem xs="12" sm="6" md="4">
+			<MudCard Style="height:100%">
+				<MudCardHeader>
+					<MudAvatar Icon="Icons.Material.Filled.Build" Color="Color.Dark" />
+					<MudText Typo="Typo.h6">Util</MudText>
+				</MudCardHeader>
+				<MudCardContent>
+					<MudText>Base de Datos, Datos Externos, Parámetros, Perfiles</MudText>
+				</MudCardContent>
+				<MudCardActions>
+					<MudButton Variant="Variant.Filled" Color="Color.Dark" Href="/base-datos">Ir a Util</MudButton>
+				</MudCardActions>
+			</MudCard>
+		</MudItem>
+		<MudItem xs="12" sm="6" md="4">
+			<MudCard Style="height:100%">
+				<MudCardHeader>
+					<MudAvatar Icon="Icons.Material.Filled.ViewModule" Color="Color.Default" />
+					<MudText Typo="Typo.h6">Ventanas</MudText>
+				</MudCardHeader>
+				<MudCardContent>
+					<MudText>Gestión de ventanas abiertas</MudText>
+				</MudCardContent>
+				<MudCardActions>
+					<MudButton Variant="Variant.Filled" Color="Color.Default" Href="/ventanas">Ir a Ventanas</MudButton>
+				</MudCardActions>
+			</MudCard>
+		</MudItem>
+	</MudGrid>
+	<MudDivider Class="my-4" />
+	<MudText Typo="Typo.caption">Versión migrada WinForms → Blazor. Todos los módulos están accesibles desde el menú o desde aquí.</MudText>
+</MudContainer>

@@ -1,0 +1,128 @@
+:root {
+  /* Veneto branding colors */
+  --mud-palette-primary: #e30613;
+  --mud-palette-secondary: #f7b733;
+  --mud-palette-tertiary: #f5f5f5;
+  --mud-palette-background: #fffdfa;
+  --mud-palette-appbar-background: #e30613;
+  --mud-palette-appbar-text: #fffdfa;
+  --mud-palette-drawer-background: #fffdfa;
+  --mud-palette-drawer-text: #e30613;
+  --mud-palette-surface: #fffdfa;
+  --mud-palette-success: #43a047;
+  --mud-palette-info: #1976d2;
+  --mud-palette-warning: #ffa000;
+  --mud-palette-error: #d32f2f;
+  --mud-palette-text-primary: #222;
+  --mud-palette-text-secondary: #e30613;
+  --mud-palette-action-default: #e30613;
+  --mud-palette-action-disabled: #f5f5f5;
+  --mud-palette-action-disabled-background: #f7b733;
+}
+
+body, html {
+  font-family: 'Montserrat', 'Roboto', Arial, sans-serif;
+  background: var(--mud-palette-background);
+  color: var(--mud-palette-text-primary);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* AppBar estilizado */
+.mud-appbar {
+  background: var(--mud-palette-appbar-background) !important;
+  color: var(--mud-palette-appbar-text) !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Drawer/Menu estilizado */
+.mud-drawer {
+  background: var(--mud-palette-drawer-background) !important;
+  color: var(--mud-palette-drawer-text) !important;
+  border-right: 1px solid #eee;
+}
+.mud-nav-link, .mud-nav-link .mud-nav-link-text {
+  color: var(--mud-palette-primary) !important;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+.mud-nav-link:hover, .mud-nav-link.active {
+  background: var(--mud-palette-secondary) !important;
+  color: #fff !important;
+}
+
+/* Tarjetas estilizadas */
+.mud-card {
+  border-radius: 18px;
+  box-shadow: 0 4px 24px 0 rgba(0,0,0,0.07);
+  border: 1px solid #f0f0f0;
+  background: #fffdfa;
+  transition: box-shadow 0.2s;
+}
+.mud-card:hover {
+  box-shadow: 0 8px 32px 0 rgba(227,6,19,0.10);
+  border-color: var(--mud-palette-primary);
+}
+
+/* Botones personalizados */
+.mud-button {
+  border-radius: 8px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.mud-button.mud-button-filled-primary {
+  background: var(--mud-palette-primary) !important;
+  color: #fff !important;
+}
+.mud-button.mud-button-filled-secondary {
+  background: var(--mud-palette-secondary) !important;
+  color: #fff !important;
+}
+.mud-button.mud-button-filled-info {
+  background: var(--mud-palette-info) !important;
+  color: #fff !important;
+}
+.mud-button.mud-button-filled-warning {
+  background: var(--mud-palette-warning) !important;
+  color: #fff !important;
+}
+.mud-button.mud-button-filled-success {
+  background: var(--mud-palette-success) !important;
+  color: #fff !important;
+}
+.mud-button:hover {
+  filter: brightness(0.95);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+}
+
+/* Footer estilizado */
+.mud-footer {
+  background: #f7b733;
+  color: #fffdfa;
+  text-align: center;
+  padding: 12px 0;
+  font-size: 1rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* Mejorar inputs */
+.mud-input, .mud-input-root {
+  border-radius: 8px !important;
+}
+.mud-input-root input {
+  background: #fffdfa !important;
+}
+
+/* Mejorar avatar */
+.mud-avatar {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+/* Responsive container padding */
+.mud-container.pa-4 {
+  padding: 2rem 1rem !important;
+}

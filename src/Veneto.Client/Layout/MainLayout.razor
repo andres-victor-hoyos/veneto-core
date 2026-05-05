@@ -1,0 +1,21 @@
+﻿@inherits LayoutComponentBase
+@using MudBlazor
+
+@using Veneto.Client
+<MudLayout>
+    <MudAppBar Elevation="1">
+        <MudImage Src="logo.svg" Alt="Veneto Logo" Style="height:48px; margin-right:16px;" />
+        <MudText Typo="Typo.h6" Class="d-inline-block align-middle">Veneto Digital</MudText>
+    </MudAppBar>
+    <MudDrawer Open="true" ClipMode="DrawerClipMode.Always" Variant="DrawerVariant.Temporary">
+        <NavMenu />
+    </MudDrawer>
+    <MudMainContent>
+        <MudContainer MaxWidth="MaxWidth.Large" Class="pa-4">
+            @Body
+        </MudContainer>
+    </MudMainContent>
+    <MudFooter Elevation="1">
+        <MudText Typo="Typo.caption">Usuario: admin | Versión: 1.0 | © 2026 Veneto</MudText>
+    </MudFooter>
+</MudLayout>
